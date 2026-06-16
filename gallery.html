@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery — CSS Final Project</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip link: hidden until focused -->
+  <a href="#main" class="skip-link">Skip to Main Content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <span class="nav__brand">Wander &amp; Wonder</span>
+      <ul class="nav__links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <h1>Photo Gallery</h1>
+      <p>
+        Six photographs arranged with CSS Grid. Hover or focus any image to
+        see it gently zoom in.
+      </p>
+    </section>
+
+    <section class="gallery" aria-label="Photo gallery">
+      <figure>
+        <img src="https://picsum.photos/seed/gallery1/500/400" alt="Calm lake reflecting a clear blue sky" />
+        <figcaption>Still Waters</figcaption>
+      </figure>
+      <figure>
+        <img src="https://picsum.photos/seed/gallery2/500/400" alt="Dense green forest path in morning light" />
+        <figcaption>Forest Trail</figcaption>
+      </figure>
+      <figure>
+        <img src="https://picsum.photos/seed/gallery3/500/400" alt="Golden desert dunes under a warm sky" />
+        <figcaption>Desert Dunes</figcaption>
+      </figure>
+      <figure>
+        <img src="https://picsum.photos/seed/gallery4/500/400" alt="Rocky coastline meeting the ocean waves" />
+        <figcaption>Coastal Cliffs</figcaption>
+      </figure>
+      <figure>
+        <img src="https://picsum.photos/seed/gallery5/500/400" alt="City skyline glowing at dusk" />
+        <figcaption>City Lights</figcaption>
+      </figure>
+      <figure>
+        <img src="https://picsum.photos/seed/gallery6/500/400" alt="Snow-covered mountain peak above the clouds" />
+        <figcaption>Snowy Summit</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Wander &amp; Wonder — CSS Final Project by cuongdinh101.</p>
+  </footer>
+</body>
+</html>

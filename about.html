@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — CSS Final Project</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip link: hidden until focused -->
+  <a href="#main" class="skip-link">Skip to Main Content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <span class="nav__brand">Wander &amp; Wonder</span>
+      <ul class="nav__links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html" aria-current="page">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <h1>About the Author</h1>
+      <p>A little background on the person behind these photographs.</p>
+    </section>
+
+    <section>
+      <div class="profile">
+        <img
+          src="https://picsum.photos/seed/about-portrait/600/600"
+          alt="Portrait of the site author holding a camera"
+        />
+        <div>
+          <h2>Hello, I'm a Traveler</h2>
+          <p>
+            I am a student learning HTML and CSS through Coursera. This site is
+            my final project, combining everything I've practiced: semantic
+            markup, the box model, Flexbox, CSS Grid, and accessible design.
+          </p>
+          <p>
+            I love capturing quiet landscapes and busy cityscapes alike. When
+            I'm not behind a camera, I'm writing code and exploring new places.
+          </p>
+          <h2>What I focused on</h2>
+          <ul class="features">
+            <li>Clean, readable layout with strong color contrast</li>
+            <li>Keyboard-accessible "Skip to Main Content" link</li>
+            <li>Consistent navigation across all three pages</li>
+            <li>Responsive design using Grid and Flexbox</li>
+            <li>Friendly hover feedback on links and images</li>
+          </ul>
+          <p>
+            Thanks for visiting! Explore the
+            <a href="gallery.html">Gallery</a> or return
+            <a href="index.html">Home</a>.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Wander &amp; Wonder — CSS Final Project by cuongdinh101.</p>
+  </footer>
+</body>
+</html>
